@@ -3,3 +3,4 @@
 - Create site config using tutorial
 - Pull in nav2 as dep
 - Pull in gazebo (ignition)
+- Launch files for nav2 and gazebo ign
