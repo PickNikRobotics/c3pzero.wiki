@@ -1,3 +1,7 @@
+MILESTONE 1: Go to Pose / point to point nav
+MILESTONE 2: Basic Mission control - navigate around obstacles
+
+
 - Create development docker container for project
 - Base docker image of moveitstudio hackathon image
   - volume map siteconfig into container
@@ -26,5 +30,28 @@
 
 - Send goal from MoveIt Studio to Nav 2
   - add behavior in siteconfig to send goal position to Nav 2
+  - write behavior that allows user to type in (x, y, yaw) and send this coord to Nav 2 [MILESTONE 1]
 
 - Send Nav 2 goals to Gazebo and publish odom
+
+- Behavior that reads yaml file of goal locations(key | coord(x,y,yaw) pairs) [MILESTONE 2]
+  - When user loads behavior in Studio, Robot performs mission successfully 
+  - behavior will read in locations from yaml file sequentially
+  - Robot will loop through goal positions
+
+Milestone 2 track 1: Simulation Env/world additions
+- add obstacles to gazebo
+- add map
+  - use Gimp
+  - map params defined in yaml
+- in a separate launch file, launch Gazebo with obstacles
+  - empty world will be maintained
+- Gazebo needs lidar
+  - publishing laser scan messages
+- Nav 2 needs to load map
+  - Define cost map params
+- With Go to Pose behavior, Robot should be able to navigate obstacles
+
+Milestone 2 track 2: Enhance mission control
+- update mission yaml with flags for robot state
+- 
