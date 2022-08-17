@@ -1,0 +1,5 @@
+- Create development docker container for project
+- Base docker image of moveitstudio hackathon image
+- Create site config using tutorial
+- Pull in nav2 as dep
+- Pull in gazebo (ignition)
